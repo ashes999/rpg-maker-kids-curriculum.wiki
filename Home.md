@@ -12,6 +12,7 @@
 - BFXR and FreeSound
 - Battle processing (eg. bosses)
 - Random battles
+- Balloons!
 
 # Advanced Course
 
